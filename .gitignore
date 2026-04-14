@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.firmata_flashed
+_StandardFirmata/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
